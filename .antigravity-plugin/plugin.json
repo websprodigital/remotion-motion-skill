@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "motion-graphic-pro",
+  "displayName": "Motion Graphic Pro (Remotion & 60fps Cinema Engine)",
+  "version": "1.0.0",
+  "description": "Skill motion graphic & transisi video profesional 60fps dengan optical motion blur, color harmonization, audio 160 BPM tersinkronisasi, dan integrasi Remotion v4.",
+  "suggestedPrompts": [
+    "Buatkan video motion cepat dengan transisi profesional dari foto-foto yang diupload",
+    "Buat video promo vertikal 9:16 60fps dengan transisi whip-pan dan spin-zoom",
+    "Buat komposisi Remotion dengan TransitionSeries dan motionBlur"
+  ],
+  "author": {
+    "name": "websprodigital",
+    "url": "https://github.com/websprodigital"
+  },
+  "repository": "https://github.com/websprodigital/remotion-motion-skill",
+  "license": "MIT",
+  "keywords": [
+    "remotion",
+    "motion-graphics",
+    "video-editing",
+    "transitions",
+    "60fps",
+    "antigravity-skill"
+  ]
+}
